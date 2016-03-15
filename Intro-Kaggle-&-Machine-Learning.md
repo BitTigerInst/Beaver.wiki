@@ -2,7 +2,10 @@
 由于本人水平有限，本文仅供初学者快速入门参考，错误疏漏之处还请大牛们多多指点
 
 # Introduction of Machine Learning
-
+什么时候用Machine Learning
+1. 存在某种潜在规则
+2. 但没有办法很简单的用程序直接定义来做逻辑判断
+3. 这些潜在规则有很多资料可以作为观察学习的来源
 
 
 ## Programming Language
@@ -27,6 +30,9 @@
 ## 相关项目
 [San Francisco Crime Classification](https://www.kaggle.com/c/sf-crime)
 
+
+# Extension
+## 机器学习十大API
 
 
 # Reference
