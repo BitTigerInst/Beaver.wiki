@@ -7,6 +7,6 @@ Welcome to the Beaver wiki!
 
 
 # Content List
-[Introduction of Kaggle and Machine Learning](https://github.com/BitTigerInst/Beaver/wiki/Intro-Kaggle-&-Machine-Learning)
-[Introduction of Apache Storm](https://github.com/BitTigerInst/Beaver/wiki/Intro.-Apache-Storm)
-[Introduction of Visualization](https://github.com/BitTigerInst/Beaver/wiki/Intro.-Virtualization)
+[Introduction of Kaggle and Machine Learning](https://github.com/BitTigerInst/Beaver/wiki/Intro-Kaggle-&-Machine-Learning) <br>
+[Introduction of Apache Storm](https://github.com/BitTigerInst/Beaver/wiki/Intro.-Apache-Storm)<br>
+[Introduction of Visualization](https://github.com/BitTigerInst/Beaver/wiki/Intro.-Virtualization)<br>
