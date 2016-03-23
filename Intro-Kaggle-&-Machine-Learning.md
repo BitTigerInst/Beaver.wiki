@@ -34,5 +34,9 @@
 # Extension
 ## 机器学习十大API
 
+# 入门教程
+https://www.dataquest.io 一个类似codeacademy的交互式data analysis和Machine Learning学习平台，部分资源免费
+https://www.coursera.org/learn/machine-learning Standford的Machine Learning公开课
+
 
 # Reference
