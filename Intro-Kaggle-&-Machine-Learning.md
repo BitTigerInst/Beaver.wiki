@@ -35,8 +35,11 @@
 ## 机器学习十大API
 
 # 入门教程
-https://www.dataquest.io 一个类似codeacademy的交互式data analysis和Machine Learning学习平台，部分资源免费
-https://www.coursera.org/learn/machine-learning Standford的Machine Learning公开课
-
+https://www.dataquest.io 一个类似codeacademy的交互式data analysis和Machine Learning学习平台，部分资源免费 <br>
+https://www.coursera.org/learn/machine-learning Standford的Machine Learning公开课 <br>
+[KNIME](https://www.knime.org/) 一个GUI集成环境，提供Machine Learning, Big Data组件化的拼接，推荐初学者用来练习，另Coursera提供了UC San Diego的课程 <br>
+[UC San Diego Machine Learning with Big Data](https://www.coursera.org/learn/machinelearningwithbigdata)<br>
+关于书籍，推荐直接在[safari book online](https://www.safaribooksonline.com/home/)上搜索，可以申请free trial <br>
+或者直接在[scikit-learn](http://scikit-learn.org/stable/)官网找示例学习
 
 # Reference
